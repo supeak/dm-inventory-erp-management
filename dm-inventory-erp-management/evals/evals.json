@@ -1,0 +1,23 @@
+{
+  "skill_name": "dm-inventory-erp-management",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I just uploaded our inventory spreadsheet and 12 months of sales data. Can you give me a full dashboard showing everything — stock levels, what's low, sales trends, and what I need to reorder? We're an alcohol distributor.",
+      "expected_output": "A comprehensive interactive HTML dashboard with tabs for inventory overview, low-stock alerts, sales trends, channel breakdowns, and reorder recommendations. Should include charts and color-coded risk indicators.",
+      "files": ["sample_inventory.csv", "sample_sales_history.csv"]
+    },
+    {
+      "id": 2,
+      "prompt": "Christmas is coming up in 6 weeks. Based on our inventory and sales data, what should we be ordering more of? What products should we push harder to sell? Give me a plan.",
+      "expected_output": "A seasonal recommendation report focused on holiday preparation: products to stock up on (champagne, premium spirits, whisky for gifting), products to promote/discount if overstocked, channel-specific strategies, and a prioritized action list with estimated order costs.",
+      "files": ["sample_inventory.csv", "sample_sales_history.csv"]
+    },
+    {
+      "id": 3,
+      "prompt": "Generate a monthly report for our alcohol distribution business. I want to see how each sales channel is performing — retail, bars, grocery, and online — with the top products in each and any alerts I should know about.",
+      "expected_output": "A monthly report HTML dashboard with channel-by-channel analysis including revenue comparison bar charts, top 5 products per channel, channel growth rates, channel mix trends, and a low-stock alerts section. Should be presentation-quality with print-friendly styling.",
+      "files": ["sample_inventory.csv", "sample_sales_history.csv"]
+    }
+  ]
+}
